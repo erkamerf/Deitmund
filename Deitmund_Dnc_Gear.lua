@@ -130,7 +130,7 @@ function init_gear_sets()
     -- Default set for any weaponskill that isn't any more specifically defined
     sets.precast.WS = {ammo="Voluspa Tathlum",
         head="Maxixi Tiara +3",
-        body={ name="Herculean Vest", augments={'"Waltz" potency +9%','Mag. Acc.+7','Weapon skill damage +8%',}},
+        body="Caligo Harness",
         hands="Maxixi Bangles +3",
         legs="Maxixi Tights +3",
         feet={ name="Herculean Boots", augments={'Accuracy+5','Spell interruption rate down -2%','Weapon skill damage +9%','Accuracy+18 Attack+18',}},
